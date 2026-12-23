@@ -230,6 +230,9 @@ Medidos sobre la ortofoto PNOA del IGN (junio de 2024, CC BY 4.0) y las alturas 
 ## Tráfico y gente (`src/vida.js`)
 Código propio. La idea de reciclar coches y peatones alrededor del jugador viene de [Slop New York](https://github.com/mrdoob/slop-newyork), de Mr.doob (licencia MIT). La barra de carga por pasos (`src/cargando.js`) está adaptada del mismo proyecto.
 
+## Conducción, mando y pantalla táctil (`src/coche.js`, `src/choque.js`, `src/mandos.js`)
+Adaptado de [Slop New York](https://github.com/mrdoob/slop-newyork), de Mr.doob: `js/controllers.js` y `js/cameras.js` (conducción y cámara), `js/building-collision.js` (choques), `js/gamepad-controls.js` y `js/touch-controls.js` (entradas). Licencia MIT; el texto completo está más abajo, en «Carga por barrios». El modelo del coche es propio.
+
 ## Sierra, comarca y horizonte (`src/sierra.js`)
 Relieve MDT05, MDT25 y MDT200, vegetación del LiDAR (MDS normalizado) y ortofoto PNOA, todo del Instituto Geográfico Nacional, CC BY 4.0 scne.es.
 
