@@ -228,7 +228,7 @@ Trazado de OpenStreetMap (ODbL), relieve del IGN (CC BY 4.0) y huellas del Catas
 Medidos sobre la ortofoto PNOA del IGN (junio de 2024, CC BY 4.0) y las alturas de su modelo de superficies. Aspecto del Paseo Chapí, las Malvas, María Auxiliadora, Puerta de Almansa y Comunidad Valenciana a partir de fotos de Wikimedia Commons (2006-2017), que no se incluyen; cada archivo dice cuáles y qué está inventado.
 
 ## Tráfico y gente (`src/vida.js`)
-Código propio. La idea de reciclar coches y peatones alrededor del jugador viene de [Slop New York](https://github.com/mrdoob/slop-newyork), de Mr.doob (licencia MIT).
+Código propio. La idea de reciclar coches y peatones alrededor del jugador viene de [Slop New York](https://github.com/mrdoob/slop-newyork), de Mr.doob (licencia MIT). La barra de carga por pasos (`src/cargando.js`) está adaptada del mismo proyecto.
 
 ## Sierra, comarca y horizonte (`src/sierra.js`)
 Relieve MDT05, MDT25 y MDT200, vegetación del LiDAR (MDS normalizado) y ortofoto PNOA, todo del Instituto Geográfico Nacional, CC BY 4.0 scne.es.
