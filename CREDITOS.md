@@ -1,0 +1,247 @@
+# Créditos
+
+- Edificios: Dirección General del Catastro (INSPIRE), datos transformados, consulta del 23-12-2026.
+- Relieve, LiDAR, alturas de edificios y vegetación (MDS) y ortofoto PNOA: CC BY 4.0 scne.es (Instituto Geográfico Nacional).
+- Calles y lugares: © colaboradores de OpenStreetMap (ODbL).
+- Texturas: ambientCG (CC0). Cielo: Poly Haven (CC0).
+
+## Fotos de Wikimedia Commons consultadas como referencia
+
+No hay ninguna foto incluida en el proyecto. Es la lista de fotos de estos edificios que se tuvo a mano al modelarlos;
+cada modelo de `src/singulares/` dice en su cabecera cuáles siguió.
+
+| Archivo | Autor | Licencia |
+|---|---|---|
+| 1889. Iglesia de Santiago.jpg | P. Llorente | Public domain |
+| 1900~. Fuente los Burros y Castillo.jpg | Unknown authorUnknown author | Public domain |
+| 1920. Castillo de embajadas.jpg | Unknown authorUnknown author | Public domain |
+| 1920. Villena. Iglesia de Santa María. Interior.JPG | Unknown authorUnknown author | Public domain |
+| 1920. Villena. Iglesia de Santiago. Escudos, calle Ramón y Cajal.JPG | Unknown authorUnknown author | Public domain |
+| 1920. Villena. Iglesia de Santiago. Interior.JPG | Unknown authorUnknown author | Public domain |
+| 1920. Villena. Palacio Municipal.JPG | Unknown authorUnknown author | Public domain |
+| 1920. Villena. Vista, Castillo de la Atalaya.JPG | Unknown authorUnknown author | Public domain |
+| 1920. Vista con Santiago, Sta. María, Sta. Bárabara y Castillo.jpg | Unknown authorUnknown author | Public domain |
+| 1920~. Castillo de la Atalaya. Vista panorámica (fragmento 1).jpg | Unknown authorUnknown author | Public domain |
+| 1920~. Castillo de la Atalaya. Vista panorámica (fragmento 2).jpg | Unknown authorUnknown author | Public domain |
+| 1920~. Castillo de la Atalaya. Vista panorámica (fragmento 3).jpg | Unknown authorUnknown author | Public domain |
+| 1920~. Castillo de la Atalaya. Vista panorámica.jpg | Unknown authorUnknown author | Public domain |
+| 1920~. Postal. Torre de Santa María.jpg | Ss. de Sáez Pto. | Public domain |
+| 1924. Plaza de toros. Interior.jpg | F. Martínez Alcover | Public domain |
+| 1924. Plaza de toros.jpg | F. Martínez Alcover | Public domain |
+| 1924. Villena. Plaza de toros. Corrida inaugural.jpg | Unknown authorUnknown author | Public domain |
+| 1924~. Ayuntamiento. Patio.jpg | Unknown authorUnknown author | Public domain |
+| 1924~. Ayuntamiento.jpg | Unknown authorUnknown author | Public domain |
+| 1924~. Castillo de la Atalaya.jpg | Unknown authorUnknown author | Public domain |
+| 1924~. Colegio Salesianos e Iglesia María Auxiliadora.jpg | Unknown authorUnknown author | Public domain |
+| 1924~. Iglesia de Santa María. Altar.jpg | Unknown authorUnknown author | Public domain |
+| 1924~. Iglesia de Santa María.jpg | Unknown authorUnknown author | Public domain |
+| 1924~. Iglesia de Santiago. Verja.jpg | Unknown authorUnknown author | Public domain |
+| 1924~. Iglesia de Santiago.jpg | Unknown authorUnknown author | Public domain |
+| 1924~. Plaza de Toros.jpg | Unknown authorUnknown author | Public domain |
+| 1930. Iglesia María Auxiliadora. Interior.jpg | Unknown authorUnknown author | Public domain |
+| 1930~. Plaza de Santiago y Castillo.jpg | Unknown authorUnknown author | Public domain |
+| 1930~. Villena. Calle Mayor y Santa María.jpg | Unknown authorUnknown author | Public domain |
+| 1930~. Villena. Iglesia de Santiago. Interior.jpg | Unknown authorUnknown author | Public domain |
+| 1930~. Villena. Iglesia de Santiago. Puerta lateral.jpg | Unknown authorUnknown author | Public domain |
+| 1933. Villena. Calle Mayor y Santa María.jpg | Unknown authorUnknown author | Public domain |
+| 1933. Villena. Castillo de la Atalaya. Patio de armas.jpg | Unknown authorUnknown author | Public domain |
+| 1933. Villena. Castillo de la Atalaya. Vista.jpg | Unknown authorUnknown author | Public domain |
+| 1933. Villena. Castillo de la Atalaya.jpg | Unknown authorUnknown author | Public domain |
+| 1933. Villena. Iglesia de Santiago. Fachada.jpg | Unknown authorUnknown author | Public domain |
+| 1933. Villena. Palacio Municipal. Fachada.jpg | Unknown authorUnknown author | Public domain |
+| 1933. Villena. Plaza de Santiago. Casa Selva.jpg | Unknown authorUnknown author | Public domain |
+| 1933. Villena. Vista con Santa María.jpg | Unknown authorUnknown author | Public domain |
+| 1933. Villena. Vista con el Castillo de la Atalaya.jpg | Unknown authorUnknown author | Public domain |
+| 1933. Vista aérea. Castillo 1.jpg | Unknown authorUnknown author | Public domain |
+| 1933. Vista aérea. Castillo 2.jpg | Unknown authorUnknown author | Public domain |
+| 1934. Villena. Calle Mayor con Almudín e Iglesia de Santiago.jpg | Unknown authorUnknown author | Public domain |
+| 1935. Villena. Castillo de la Atalaya.jpg | Unknown authorUnknown author | Public domain |
+| 1936~. Villena. Iglesia de Santa María. Exterior.jpg | Unknown authorUnknown author | Public domain |
+| 1936~. Villena. Iglesia de Santa María. Interior 1.jpg | Unknown authorUnknown author | Public domain |
+| 1936~. Villena. Iglesia de Santa María. Interior 2.jpg | Unknown authorUnknown author | Public domain |
+| 1937~. Villena. Palacio Municipal. Salón de Sesiones (Junta de Enseñanza).jpg | Unknown authorUnknown author | Public domain |
+| 1940. Villena. Rabal y Castillo de la Atalaya.jpg | Unknown authorUnknown author | Public domain |
+| 1940~. Villena. Castillo de la Atalaya.jpg | Unknown authorUnknown author | Public domain |
+| 1944. Villena. Iglesia de Santiago desde el Castillo.jpg | Unknown authorUnknown author | Public domain |
+| 2007. Plaza de Santiago.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Altar de Santiago.jpg | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Avda. de la Constitución a la altura de la Plaza de Toros.jpg | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Ayuntamiento villena.jpg | ? | CC BY 2.5 |
+| Cargos castillo.JPG | Ribera | Public domain |
+| Casa selva villena.jpg | ? | CC BY 2.5 |
+| Castillo Atalaya, desde inicio sendero a salvatierra y mina de los colores.jpg | Antonio Bañón Francés | CC BY-SA 3.0 |
+| Castillo Atalaya, desde inicio sendero a salvatierra y mina de los colores2.jpg | Antonio Bañón Francés | CC BY-SA 3.0 |
+| Castillo Salvatierra.jpg | Antonio Bañón Francés | CC BY-SA 3.0 |
+| Castillo atalaya villena.jpg | ? | CC BY-SA 2.5 |
+| Castillo de Salvatierra desde Villena.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya, visto desde Las Cruces.JPG | Antonio Bañón Francés | CC BY-SA 3.0 |
+| Castillo de la Atalaya. Aspillera 1.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Aspillera 2.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Capilla de la Virgen de las Nieves 1.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Capilla de la Virgen de las Nieves 2.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Capilla de la Virgen de las Nieves 3.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Capilla de la Virgen de las Nieves 4.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Capilla de la Virgen de las Nieves 5.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Capilla de la Virgen de las Nieves. Panel.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Capilla de la Virgen de las Nieves. Pozo 1.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Capilla de la Virgen de las Nieves. Pozo 2.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Cueva.jpg | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Castillo de la Atalaya. Cuevas bajo el muro N.jpg | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Castillo de la Atalaya. Desde Plaza Santa Bárbara.jpg | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Castillo de la Atalaya. Desde la plaza de San Antón.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Castillo de la Atalaya. Grafitos.jpg | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Castillo de la Atalaya. Patio de armas 1.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Patio de armas 2.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Patio de armas 3.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Patio de armas 4.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Patio de armas 5.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Patio de armas 6.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Patio de armas y Torre del homenaje.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Primera sala. Cúpula almohade.jpg | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Castillo de la Atalaya. Puerta de entrada.jpg | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Castillo de la Atalaya. Rabal y Polígono de Bulilla.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Rabal y Santa María.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Torre del Homenaje y cuevas.jpg | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Castillo de la Atalaya. Torre del Homenaje.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Castillo de la Atalaya. Torre del homenaje.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Castillo de la Atalaya. Torres NE.jpg | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Castillo de la Atalaya. Torreón NE.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Castillo de la Atalaya. Villena. Alicante.jpg | Beatriz Sirvent from Gandia, España | CC BY-SA 2.0 |
+| Castillo de la atalaya de Villena.jpg | José Luis Filpo Cabana | CC BY-SA 4.0 |
+| Castillo der Villena.jpg | David | CC BY 2.0 |
+| Castillo villena.JPG | Ribera | Public domain |
+| Castillo y ermita de Santa Bárbara.jpg | Unknown authorUnknown author | Public domain |
+| CastilloDeVillena3.jpg | ? | CC BY-SA 3.0 |
+| Detalle de la plaza de toros de villena.JPG | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Escudo del frontón del Ayuntamiento.JPG | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Escudo del tercer piso del Ayuntamiento.JPG | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Esgrafiados de la segunda sala del castillo de la Atalaya.JPG | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Frontón del Ayuntamiento de Villena.JPG | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Iglesia de Santa María y Castillo de Villena.jpg | https://www.flickr.com/photos/rudeworks/ | CC BY-SA 2.0 |
+| Iglesia de Santiago. Altar desde los pies.jpg | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Iglesia de Santiago. Cubierta.jpg | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Iglesia santiago villena.jpg | ? | CC BY 2.5 |
+| Inscripción de prisionero del castillo.JPG | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Las seis menos veinticinco y sereno en el campanario de la Iglesia Arciprestal de Santiago Apóstol. Villena.jpg | Beatriz Sirvent from Gandia, España | CC BY-SA 2.0 |
+| Mahoma en el castillo de Villena.JPG | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Municipio di Villena 01.JPG | Superchilum | CC BY-SA 4.0 |
+| Municipio di Villena 02.JPG | Superchilum | CC BY-SA 4.0 |
+| Municipio di Villena 03.JPG | Superchilum | CC BY-SA 4.0 |
+| Muro norte del castillo de la Atalaya.JPG | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Muros del Castillo de Villena.jpg | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Oficina de turismo.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Palacio Municipal. Patio 1.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Palacio Municipal. Patio 2.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Palacio municipal de Villena en 1908.jpg | Editorial Arco | Public domain |
+| Patio del ayuntamiento.JPG | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Plaza de Santiago. Ayuntamiento.jpg | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Plaza de Santiago. Casa de la Cultura.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Plaza de Santiago. Oficina de turismo.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Plaza de Toros. Obras de reforma.jpg | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Plaza de armas del Castillo de la Atalaya.JPG | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Plaza de toros de Villena (2).jpg | ? | Public domain |
+| Rosetón grabado en la pared del castillo.JPG | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Santa María Villena lateral.jpg | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Santa María en 1890~.jpg | Unknown authorUnknown author | Public domain |
+| Santa María y Rabal 1.jpg | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Santa María y Rabal 2.JPG | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Santa maria villena.jpg | ? | CC BY-SA 2.5 |
+| Santiago de Villena desde la Calle Mayor.jpg | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Sierra de la Villa. Castillo de Salvatierra desde Villa Ángeles.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Sierra de la Villa. Castillo de Salvatierra durante la puesta de sol.jpg | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Sierra de la Villa. Villena. Castillo de la Atalaya 1.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Sierra de la Villa. Villena. Castillo de la Atalaya 2.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Torre del homenaje del castillo de la atalaya.jpg | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Villena desde el castillo.JPG | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Villena. Calle de José Zapater y Castillo.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Calsa Selva (Museo del Festero).JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Centro de recepción y castillo de la Atalaya.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Centro. Desde el Castillo de la Atalaya.jpg | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Villena. Iglesia de María Auxiliadora.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Iglesia de Santiago 1.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Iglesia de Santiago 2.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Iglesia de Santiago. Campanario BN.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Iglesia de Santiago. Escudo de Villena.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Iglesia de Santiago. Escudos restaurados.jpg | Qoan (Enrique Íñiguez Rodríguez) | CC BY-SA 3.0 |
+| Villena. Iglesia de Santiago. Gárgola 1.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Iglesia de Santiago. Gárgola 2.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Iglesia de Santiago. Placa.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Iglesia de Santiago. Portada central.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Iglesia de Santiago. Portada lateral.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Iglesia de Santiago. Reloj de sol 2.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Iglesia de Santiago. Reloj de sol.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Mercado Medieval. Castillo de la Atalaya.jpg | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Oficina de turismo.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Escudo bordado.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Fachada 1.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Fachada 2.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Fachada 3.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Frontón 2.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Frontón. Detalle. Angelote.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Frontón. Detalle. Centro.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Frontón. Detalle. Parte izquierda.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Frontón. Detalle. Sireno.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Frontón. Escudo.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Frontón. León pisciforme.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Frontón.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Placa 1627 2.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Placa 1627.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Placa 1926 2.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Placa 1926.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Placa 2.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Placa.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Portada.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Palacio Municipal. Tercer piso. Escudo.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Panel de la plaza de Santiago. Plano. Detalle.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Panel de la plaza de Santiago. Plano.jpg | Enrique Íñiguez Rodríguez (Qoan) Credit information This work was created by Enrique Íñiguez (Qoan). You are free to use | CC BY-SA 4.0 |
+| Villena. Plaza de Santiago. Cruz Roja.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Plaza de Santiago. Oficina de Turismo.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Plaza de Toros. Coso 1.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Plaza de Toros. Coso 2.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Plaza de Toros. Gradas y cúpula 1.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Plaza de Toros. Gradas, cúpula y coso 1.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Plaza de Toros. Gradas, cúpula y coso 2.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Plaza de Toros. Pirámide 1.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Plaza de Toros. Pirámide 3.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Plaza de Toros. Pirámide 4.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Plaza de Toros. Pirámide. Desde el interior.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Plaza de Toros. Puerta grande 1..JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Plaza de Toros. Puerta grande 1.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Plaza de Toros. Puerta grande 2.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Villena. Primera manzana y Castillo.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+| Virgen de las Virtudes en Santiago.JPG | Enrique Íñiguez Rodríguez (Qoan) | CC BY-SA 3.0 |
+
+## Contenedores y fincas de la avenida de la Constitución
+- Contenedores: modelados a partir de fotos de Daniel Capilla (Wikimedia Commons, CC BY-SA 4.0). Son modelos habituales en España; los de envases, papel y vidrio no consta que sean los de Villena. El de resto (y, por parecido, el orgánico) sigue el que se ve en una foto de fachada del Catastro de hacia 2015.
+- Fincas `constitucion_*`: planta del Catastro y altura del IGN. Las fotos de fachada del Catastro solo sirvieron de referencia y no se incluyen.
+
+## Pintura de la calzada
+- El eje y el sentido de cada calle son de OpenStreetMap (ODbL) y el ancho sale del Catastro. La posición exacta de cada paso de cebra es una estimación (los cruces de las calles principales), no un dato.
+
+## Teatro Chapí
+Modelo propio. Planta del Catastro, alturas y cubiertas del IGN. Fotos usadas solo como referencia (Wikimedia Commons, no se incluyen): Superchilum (2014, CC BY-SA 4.0), Enrique Íñiguez Rodríguez «Qoan» (2007 y 2010, CC BY-SA 3.0), Joanbanjo (maqueta, CC BY-SA 3.0) y F. Martínez Alcover (h. 1930, dominio público). Las fachadas laterales y parte de la trasera son inventadas.
+
+## Ferrocarril, estación y autovía A-31
+Trazado de OpenStreetMap (ODbL), relieve del IGN (CC BY 4.0) y huellas del Catastro. Aspecto de la estación, andenes, catenaria, tren y bocas del túnel a partir de fotos de Enrique Íñiguez Rodríguez «Qoan» (Wikimedia Commons, 2006-2019, CC BY-SA 3.0 y 4.0), que no se incluyen. Señales, vallas, coches, interior del túnel y fachada de la estación hacia el pueblo son inventados.
+
+## Parques y plazas (`src/singulares/parque_*.js`)
+Medidos sobre la ortofoto PNOA del IGN (junio de 2024, CC BY 4.0) y las alturas de su modelo de superficies. Aspecto del Paseo Chapí, las Malvas, María Auxiliadora, Puerta de Almansa y Comunidad Valenciana a partir de fotos de Wikimedia Commons (2006-2017), que no se incluyen; cada archivo dice cuáles y qué está inventado.
+
+## Tráfico y gente (`src/vida.js`)
+Código propio. La idea de reciclar coches y peatones alrededor del jugador viene de [Slop New York](https://github.com/mrdoob/slop-newyork), de Mr.doob (licencia MIT).
+
+## Sierra, comarca y horizonte (`src/sierra.js`)
+Relieve MDT05, MDT25 y MDT200, vegetación del LiDAR (MDS normalizado) y ortofoto PNOA, todo del Instituto Geográfico Nacional, CC BY 4.0 scne.es.
+
+## Fachadas del centro (`src/fichas/`)
+Modeladas mirando la foto de fachada del Catastro de cada edificio. Las fotos no se incluyen ni se redistribuyen. Muchos bajos y traseras son aproximados: cada ficha lo dice.
+
+## Suelos
+
+- Pasos de peatones, stop, cedas y nombres de parques y colegios: © colaboradores de OpenStreetMap (ODbL).
+- Medianas, aceras anchas y rayados de la avenida de la Constitución norte: trazados sobre la ortofoto PNOA (IGN, CC BY 4.0 scne.es).
+- Qué baldosa lleva cada manzana, los parches, grietas, tapas, flechas y líneas de aparcamiento son inventados.
+
+## Estación y autovía
+
+- Fotos de referencia (no incluidas): Enrique Íñiguez Rodríguez «Qoan», Wikimedia Commons: estación de Villena con niebla (2019, CC BY-SA 4.0); estación y almacenes (2007, 2010) y autovía (2006, 2008), CC BY-SA 3.0.
