@@ -245,3 +245,45 @@ Modeladas mirando la foto de fachada del Catastro de cada edificio. Las fotos no
 ## Estación y autovía
 
 - Fotos de referencia (no incluidas): Enrique Íñiguez Rodríguez «Qoan», Wikimedia Commons: estación de Villena con niebla (2019, CC BY-SA 4.0); estación y almacenes (2007, 2010) y autovía (2006, 2008), CC BY-SA 3.0.
+
+## Avenida de la Constitución norte, rotondas de Celada y Miguel Hernández, gasolinera y templo de Tambor de Granaderos
+- Bordillos, medianas, pintura, plazas, árboles y plantas: trazados sobre la ortofoto PNOA (vuelos de 2017, 2021 y 2024) y el LiDAR de 2023, IGN, CC BY 4.0 scne.es. Carril bici, pasos y paradas: © colaboradores de OpenStreetMap (ODbL). Plantas de edificios: Catastro.
+- Fachadas, arbolado y farolas: fotos de fachada del Catastro (2015), solo como referencia; no se incluyen.
+- Avenida norte y Fuente del Lotero: además, consultas puntuales a la vista de calle, a mano y solo como referencia; no se ha guardado, calcado ni incluido ninguna imagen. El nombre de la fuente lo dio un vecino.
+- La gasolinera va sin marca ni logotipo.
+
+## Calle Escalona, Mercado Municipal y pista del recinto ferial
+- Medidas: Catastro, ortofoto PNOA y modelo de superficies del IGN (CC BY 4.0 scne.es); calles de OpenStreetMap (ODbL).
+- Calle Escalona: colores y fachadas según las fotos del Catastro de las fincas vecinas, solo como referencia.
+- Mercado Municipal: la entrada sigue una foto de prensa de elperiodic.com (14-12-2023), sin licencia libre, vista solo como referencia y no incluida.
+
+## Colegios, La Cábila, Quevedo, explanada del museo y cruce de María Auxiliadora
+- Medidas: Catastro, ortofoto PNOA y modelo de superficies del IGN (CC BY 4.0 scne.es).
+- Aspecto, solo como referencia y sin incluir ninguna imagen: fotos de fachada del Catastro; webs de los centros (portal.edu.gva.es) y de la comparsa (morosnuevos.com); prensa (Aquí Medios de Comunicación, Alicante Plaza); «Entrada tercer instituto Villena.JPG» (Wikimedia Commons, 2009, CC BY-SA 3.0); tres vistas facilitadas por el usuario para el cruce, y consultas puntuales a la vista de calle en Quevedo y el museo.
+
+## Carga por barrios (`src/barrios.js`)
+La cola de carga por distancia viene de [Slop New York](https://github.com/mrdoob/slop-newyork) (`js/buildings.js`), con esta licencia:
+
+```
+MIT License
+
+Copyright (c) 2026 Mr.doob
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
