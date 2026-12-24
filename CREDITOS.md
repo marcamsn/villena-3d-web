@@ -293,3 +293,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+## Huecos de tierra del casco (src/singulares/tierra_resto.js)
+- Contornos, rayas, árboles y mobiliario fijo: trazados sobre la ortofoto PNOA 2024 (IGN, CC BY 4.0 scne.es) y la Ortofoto 2023, CC BY 4.0 © Institut Cartogràfic Valencià, Generalitat.
+- Aspecto a pie: consultas sueltas en Google Street View, solo como referencia; no se guarda ni se incluye ninguna imagen. Lo inventado se dice en la cabecera del archivo.
