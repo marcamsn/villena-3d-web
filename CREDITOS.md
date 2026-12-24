@@ -327,6 +327,14 @@ Trazado, marcas y jardines medidos sobre la ortofoto PNOA; relieve (`data/entrad
 - Planta, árboles y aparcamiento: trazados sobre la ortofoto PNOA 2024 (IGN, CC BY 4.0 scne.es) y la Ortofoto 2023, CC BY 4.0 © Institut Cartogràfic Valencià, Generalitat. Alturas y terreno: MDS normalizado y MDT05 del IGN, CC BY 4.0 scne.es.
 - Aspecto de la entrada: consulta a mano en Google Street View, solo como referencia; no se incluye ninguna imagen. Lo supuesto se dice en la cabecera del archivo.
 
+## Rutas guiadas (`src/paradas.js`)
+Textos escritos para el juego a partir de estas páginas, consultadas el 24-12-2026. Turismo Comunitat Valenciana es la web oficial de la Generalitat; Turismo Villena, la del Ayuntamiento.
+- Castillo. «Fortaleza de origen almohade, de finales del siglo XII»: [Turismo Comunitat Valenciana](https://www.comunitatvalenciana.com/es/alacant-alicante/villena/monumentos/castillo-la-atalaya-o-de-los-pacheco). «Las tropas de Jaime I tuvieron que asediarla tres veces para tomarla»: [Wikipedia](https://es.wikipedia.org/wiki/Castillo_de_la_Atalaya).
+- Santa María. «Se levantó en el siglo XVI sobre la antigua mezquita mayor» y «fue la iglesia del Rabal, el barrio de fuera de las murallas»: [Turismo Comunitat Valenciana](https://www.comunitatvalenciana.com/es/alacant-alicante/villena/monumentos/iglesia-parroquial-de-santa-maria-6); lo mismo en [Wikipedia](https://es.wikipedia.org/wiki/Iglesia_de_Santa_María_(Villena)).
+- Santiago. «Se construyó entre los siglos XIV y XVI y es monumento nacional desde 1931» y «dentro tiene doce columnas en espiral, algo muy raro en España»: [Turismo Comunitat Valenciana](https://www.comunitatvalenciana.com/es/alacant-alicante/villena/experiencias/iglesia-arcedianal-de-santiago-de-villena).
+- Teatro Chapí. «Está dedicado al compositor Ruperto Chapí, hijo de Villena» y «la primera piedra se puso en 1914 y se inauguró el 5 de diciembre de 1925»: [Wikipedia](https://es.wikipedia.org/wiki/Teatro_Chapí).
+- Plaza de toros. «Se inauguró en 1924, en estilo neomudéjar, y Ernest Hemingway la visitó en 1959»: [Turismo Villena](https://turismovillena.com/portfolio/plaza-plurifuncional/). «Desde la gran reforma de 2011 la cubre una cúpula»: [Turismo Comunitat Valenciana](https://www.comunitatvalenciana.com/es/alacant-alicante/villena/monumentos/plaza-de-toros-4) (Turismo Villena da 2010 para el cambio a recinto cubierto).
+
 ## Modo Vencejo (src/vencejo/)
 - Física, modelo, choques y cámara propios, sin archivos descargados. La idea de volar hacia donde mira la cámara es la de BirdGame, de «BirdGame Contributors» (github.com/lifeart/birdgame, MIT, © 2026); no se ha copiado su código.
 - data/vencejo_alturas.json: alturas medidas sobre los edificios ya dibujados en este juego (scripts/vencejo_alturas.mjs).
