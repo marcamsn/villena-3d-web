@@ -304,4 +304,25 @@ SOFTWARE.
 ## Huecos de tierra del casco (src/singulares/tierra_resto.js)
 - Contornos, rayas, árboles y mobiliario fijo: trazados sobre la ortofoto PNOA 2024 (IGN, CC BY 4.0 scne.es) y la Ortofoto 2023, CC BY 4.0 © Institut Cartogràfic Valencià, Generalitat.
 - Aspecto a pie: consultas sueltas en Google Street View, solo como referencia; no se guarda ni se incluye ninguna imagen. Lo inventado se dice en la cabecera del archivo.
+
+## Entrada norte (rotondas, CV-81 y naves)
+Trazado, marcas y jardines medidos sobre la ortofoto PNOA; relieve (`data/entrada.json`) y perfil de las naves (`data/entrada-naves.json`) del LiDAR PNOA 2023 y el MDT05, Instituto Geográfico Nacional, CC BY 4.0 scne.es. Contorno de las naves: Dirección General del Catastro (INSPIRE). Ejes, sentidos y destinos: © colaboradores de OpenStreetMap (ODbL). El texto del seto de la rotonda sur es una deducción y el centro de la rotonda norte está sin identificar.
+
+## Sureste: A-31, El Regajo, naves, gasolineras y restaurantes (`src/sureste.js`, `src/singulares/*_sureste.js`, `riesma.js`)
+- Relieve MDT05, ortofoto PNOA, alturas y vegetación de los MDS normalizados: Instituto Geográfico Nacional, CC BY 4.0 scne.es.
+- Calles, caminos, sentidos y nueve edificios que faltan en el Catastro: © colaboradores de OpenStreetMap (ODbL).
+- Plantas, número de plantas, piscinas y parcelas: Dirección General del Catastro.
+- Las fachadas de los dos restaurantes y de las gasolineras se modelaron mirando su foto de fachada del Catastro (2015), que no se incluye. Sin marcas; el nombre de Riesma va en letras sencillas.
+- Situación de Riesma: coordenadas de gastroranking.es, que coinciden con el restaurante de OpenStreetMap. Solo se usó la situación.
+
+## Ampliación del este y polideportivo (`src/este.js`, `src/singulares/polideportivo.js`)
+
+- Relieve MDT05, alturas del MDS (edificación y vegetación) y ortofoto PNOA: Instituto Geográfico Nacional, CC BY 4.0 scne.es. `data/este.jpg` es un recorte de la ortofoto.
+- Calles, caminos y cierre del recinto: © colaboradores de OpenStreetMap (ODbL). Plantas de los edificios: Dirección General del Catastro (INSPIRE).
+- Foto de referencia, no incluida: «Villena. Polideportivo», Enrique Íñiguez Rodríguez «Qoan» (2011), Wikimedia Commons, CC BY-SA 3.0.
+- Inventado: caras laterales y trasera del pabellón, tribuna por dentro, mobiliario y el agua de las piscinas (en la ortofoto están vacías).
 - Edificios que faltaban (data/casas_faltan.json): cartografía catastral INSPIRE, edificios y parcelas (D.G. del Catastro), y altura del modelo de superficies normalizado del IGN (CC BY 4.0 scne.es). Donde el Catastro no trae el edificio, el contorno está trazado sobre la ortofoto; plantas, patios y fachadas son estimación.
+
+## Cementerio municipal (src/singulares/cementerio.js)
+- Planta, árboles y aparcamiento: trazados sobre la ortofoto PNOA 2024 (IGN, CC BY 4.0 scne.es) y la Ortofoto 2023, CC BY 4.0 © Institut Cartogràfic Valencià, Generalitat. Alturas y terreno: MDS normalizado y MDT05 del IGN, CC BY 4.0 scne.es.
+- Aspecto de la entrada: consulta a mano en Google Street View, solo como referencia; no se incluye ninguna imagen. Lo supuesto se dice en la cabecera del archivo.
