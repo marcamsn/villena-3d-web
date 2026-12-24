@@ -326,3 +326,7 @@ Trazado, marcas y jardines medidos sobre la ortofoto PNOA; relieve (`data/entrad
 ## Cementerio municipal (src/singulares/cementerio.js)
 - Planta, árboles y aparcamiento: trazados sobre la ortofoto PNOA 2024 (IGN, CC BY 4.0 scne.es) y la Ortofoto 2023, CC BY 4.0 © Institut Cartogràfic Valencià, Generalitat. Alturas y terreno: MDS normalizado y MDT05 del IGN, CC BY 4.0 scne.es.
 - Aspecto de la entrada: consulta a mano en Google Street View, solo como referencia; no se incluye ninguna imagen. Lo supuesto se dice en la cabecera del archivo.
+
+## Modo Vencejo (src/vencejo/)
+- Física, modelo, choques y cámara propios, sin archivos descargados. La idea de volar hacia donde mira la cámara es la de BirdGame, de «BirdGame Contributors» (github.com/lifeart/birdgame, MIT, © 2026); no se ha copiado su código.
+- data/vencejo_alturas.json: alturas medidas sobre los edificios ya dibujados en este juego (scripts/vencejo_alturas.mjs).
