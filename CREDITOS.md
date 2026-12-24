@@ -4,6 +4,7 @@
 - Relieve, LiDAR, alturas de edificios y vegetación (MDS) y ortofoto PNOA: CC BY 4.0 scne.es (Instituto Geográfico Nacional).
 - Aparcamientos y pasos de cebra (`data/marcas.json`): leídos en las ortofotos PNOA de 2024 (IGN, CC BY 4.0 scne.es) y de 2023 del Institut Cartogràfic Valencià (© Institut Cartogràfic Valencià, Generalitat; CC BY 4.0), y completados mirando a mano Google Street View (junio de 2025), del que no se incluye nada.
 - Calles y lugares: © colaboradores de OpenStreetMap (ODbL).
+- Portada (data/maqueta.json): versión reducida de esos mismos datos del Catastro, del IGN (relieve y PNOA) y de OpenStreetMap. Código propio.
 - Texturas: ambientCG (CC0). Cielo: Poly Haven (CC0).
 
 ## Fotos de Wikimedia Commons consultadas como referencia
