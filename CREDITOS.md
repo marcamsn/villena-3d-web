@@ -242,6 +242,7 @@ Relieve MDT05, MDT25 y MDT200, vegetación del LiDAR (MDS normalizado) y ortofot
 
 ## Fachadas del centro (`src/fichas/`)
 Modeladas mirando la foto de fachada del Catastro de cada edificio. Las fotos no se incluyen ni se redistribuyen. Muchos bajos y traseras son aproximados: cada ficha lo dice.
+Bodega Las Virtudes, piscina municipal y resto de `especiales_condomina`: además, ortofoto PNOA y alturas del MDS (IGN, CC BY 4.0 scne.es) y plantas del Catastro. Cada archivo dice qué es supuesto.
 
 ## Suelos
 
@@ -267,6 +268,10 @@ Modeladas mirando la foto de fachada del Catastro de cada edificio. Las fotos no
 ## Colegios, La Cábila, Quevedo, explanada del museo y cruce de María Auxiliadora
 - Medidas: Catastro, ortofoto PNOA y modelo de superficies del IGN (CC BY 4.0 scne.es).
 - Aspecto, solo como referencia y sin incluir ninguna imagen: fotos de fachada del Catastro; webs de los centros (portal.edu.gva.es) y de la comparsa (morosnuevos.com); prensa (Aquí Medios de Comunicación, Alicante Plaza); «Entrada tercer instituto Villena.JPG» (Wikimedia Commons, 2009, CC BY-SA 3.0); tres vistas facilitadas por el usuario para el cruce, y consultas puntuales a la vista de calle en Quevedo y el museo.
+
+## Edificios especiales del centro, Ferriz y El Rabal
+- Medidas: Catastro, ortofoto PNOA y modelo de superficies del IGN (CC BY 4.0 scne.es).
+- Aspecto, solo como referencia y sin incluir ninguna imagen: fotos de fachada del Catastro y fotos de Enrique Íñiguez Rodríguez «Qoan» en Wikimedia Commons: Ermita San José de Villena (2009) y Casa Mergelina (2009), CC BY-SA 3.0; Ermita de San Antón y su portada (2017), CC BY-SA 4.0.
 
 ## Carga por barrios (`src/barrios.js`)
 La cola de carga por distancia viene de [Slop New York](https://github.com/mrdoob/slop-newyork) (`js/buildings.js`), con esta licencia:
