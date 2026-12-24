@@ -2,6 +2,7 @@
 
 - Edificios: Dirección General del Catastro (INSPIRE), datos transformados, consulta del 23-12-2026.
 - Relieve, LiDAR, alturas de edificios y vegetación (MDS) y ortofoto PNOA: CC BY 4.0 scne.es (Instituto Geográfico Nacional).
+- Aparcamientos y pasos de cebra (`data/marcas.json`): leídos en las ortofotos PNOA de 2024 (IGN, CC BY 4.0 scne.es) y de 2023 del Institut Cartogràfic Valencià (© Institut Cartogràfic Valencià, Generalitat; CC BY 4.0), y completados mirando a mano Google Street View (junio de 2025), del que no se incluye nada.
 - Calles y lugares: © colaboradores de OpenStreetMap (ODbL).
 - Texturas: ambientCG (CC0). Cielo: Poly Haven (CC0).
 
@@ -297,3 +298,4 @@ SOFTWARE.
 ## Huecos de tierra del casco (src/singulares/tierra_resto.js)
 - Contornos, rayas, árboles y mobiliario fijo: trazados sobre la ortofoto PNOA 2024 (IGN, CC BY 4.0 scne.es) y la Ortofoto 2023, CC BY 4.0 © Institut Cartogràfic Valencià, Generalitat.
 - Aspecto a pie: consultas sueltas en Google Street View, solo como referencia; no se guarda ni se incluye ninguna imagen. Lo inventado se dice en la cabecera del archivo.
+- Edificios que faltaban (data/casas_faltan.json): cartografía catastral INSPIRE, edificios y parcelas (D.G. del Catastro), y altura del modelo de superficies normalizado del IGN (CC BY 4.0 scne.es). Donde el Catastro no trae el edificio, el contorno está trazado sobre la ortofoto; plantas, patios y fachadas son estimación.
