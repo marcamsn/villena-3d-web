@@ -1,6 +1,6 @@
 // Guarda la página y el juego en el aparato: la segunda vez abre sin volver a bajarlo, y también sin cobertura.
 // VERSION la pone scripts/publicar.mjs. Página y juego van siempre en pareja: el juego se pide con su versión, y nunca se mezcla uno nuevo con otro viejo.
-const V='628d9b86deae',C='villena-'+V,JUEGO='juego.js?v='+V,ESPERA=4000;
+const V='50db2e7aadfd',C='villena-'+V,JUEGO='juego.js?v='+V,ESPERA=4000;
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(C);
  try{const r=await fetch('./',{cache:'reload'});if(!r.ok||!(await r.clone().text()).includes(JUEGO))throw Error('la página servida es de otra versión');await c.put('./',r);
   for(const f of[JUEGO,'app.webmanifest','icono-192.png'])await c.add(f)}catch(x){await caches.delete(C);throw x}
