@@ -232,6 +232,8 @@ Medidos sobre la ortofoto PNOA del IGN (junio de 2024, CC BY 4.0) y las alturas 
 ## Tráfico y gente (`src/vida.js`)
 Código propio. La idea de reciclar coches y peatones alrededor del jugador viene de [Slop New York](https://github.com/mrdoob/slop-newyork), de Mr.doob (licencia MIT). La barra de carga por pasos (`src/cargando.js`) está adaptada del mismo proyecto.
 
+La gente (`src/persona.js`, `src/persona_ropa.js`, `src/andares.js`, `src/vecinos.js`): las tablas de perfiles del cuerpo, los tubos de anillos, los pesos por hueso y la deformación de mujer, el paso con los pies clavados, la idea de sacar a cada persona de un número y los colores empaquetados están adaptados de Slop New York (`js/pedestrians.js`, licencia MIT, texto completo en «Carga por barrios»). Los niveles de detalle, la cara, el pelo, las manos, la ropa y sus pliegues, lo que llevan, sentarse y los gestos son propios. Son personas inventadas: ninguna está sacada de una persona real ni de una foto.
+
 ## Conducción, mando y pantalla táctil (`src/coche.js`, `src/choque.js`, `src/mandos.js`)
 Adaptado de [Slop New York](https://github.com/mrdoob/slop-newyork), de Mr.doob: `js/controllers.js` y `js/cameras.js` (conducción y cámara), `js/building-collision.js` (choques), `js/gamepad-controls.js` y `js/touch-controls.js` (entradas). Licencia MIT; el texto completo está más abajo, en «Carga por barrios».
 
