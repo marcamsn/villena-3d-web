@@ -1,6 +1,6 @@
 // Guarda la página y el juego en el aparato: la segunda vez abre sin volver a bajarlo, y también sin cobertura.
 // VERSION la pone scripts/publicar.mjs. Página y juego van siempre en pareja: el juego se pide con su versión, y nunca se mezcla uno nuevo con otro viejo.
-const V='2550621fb351',C='villena-'+V,JUEGO='juego.js?v='+V,ESPERA=4000;
+const V='e155cd8c9e90',C='villena-'+V,JUEGO='juego.js?v='+V,ESPERA=4000;
 // Zonas lejanas de esta versión (las pone publicar.mjs). Van en su propia caja, que pasa de una versión a otra: se guarda la que se visita, y como el nombre lleva su huella,
 // una que no cambia no se baja otra vez y una vieja no puede servirse a un juego nuevo
 const ZONAS=[],CZ='zonas-villena',zona=u=>/\/zonas\/([\w.-]+\.js)$/.exec(u.pathname)?.[1];
