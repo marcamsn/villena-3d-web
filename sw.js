@@ -1,9 +1,9 @@
 // Guarda la página y el juego en el aparato: la segunda vez abre sin volver a bajarlo, y también sin cobertura.
 // VERSION la pone scripts/publicar.mjs. Página y juego van siempre en pareja: el juego se pide con su versión, y nunca se mezcla uno nuevo con otro viejo.
-const V='69d21f22f0fc',C='villena-'+V,JUEGO='juego.js?v='+V,ESPERA=4000;
+const V='d0e5d6f521ca',C='villena-'+V,JUEGO='juego.js?v='+V,ESPERA=4000;
 // Zonas lejanas de esta versión (las pone publicar.mjs). Van en su propia caja, que pasa de una versión a otra: se guarda la que se visita, y como el nombre lleva su huella,
 // una que no cambia no se baja otra vez y una vieja no puede servirse a un juego nuevo
-const ZONAS=[],CZ='zonas-villena',zona=u=>/\/zonas\/([\w.-]+\.js)$/.exec(u.pathname)?.[1];
+const ZONAS=["virtudes.1f031cf5fada.js"],CZ='zonas-villena',zona=u=>/\/zonas\/([\w.-]+\.js)$/.exec(u.pathname)?.[1];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(C);
  try{const r=await fetch('./',{cache:'reload'});if(!r.ok||!(await r.clone().text()).includes(JUEGO))throw Error('la página servida es de otra versión');await c.put('./',r);
   for(const f of[JUEGO,'app.webmanifest','icono-192.png'])await c.add(f)}catch(x){await caches.delete(C);throw x}

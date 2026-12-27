@@ -353,6 +353,11 @@ Páginas consultadas el 25-12-2026, solo como referencia: ninguna de sus fotos s
 - Aspecto, solo como referencia y sin incluir ninguna imagen: fotos del anuncio de venta de la nave de la esquina (kasa21.es, febrero de 2026); de la gasolinera, dos fotos de prensa de elperiodic.com (19-5-2025); de la avenida, elperiodicodevillena.com (10-12-2019).
 - Escudo del muro: dibujo propio y sencillo hecho en código a partir de su descripción (Wikipedia, «Escudo de Villena»). No se ha encontrado foto del muro: sitio y tamaño del escudo y altura del muro son supuestos, y va sin texto.
 
+## Las Virtudes (`src/lejanas/virtudes.js`, `data/lejanas/virtudes.*`)
+- Relieve MDT05, alturas del MDS (edificación y vegetación) y ortofoto PNOA (`data/lejanas/virtudes.webp` es un recorte reducido): Instituto Geográfico Nacional, CC BY 4.0 scne.es.
+- Plantas y número de pisos: Dirección General del Catastro (INSPIRE). Calles, estanque, fuentes, mesas y Chopo de La Virgen: © colaboradores de OpenStreetMap (ODbL). Anchos del asfalto, pasos de cebra, explanada y arbolado: medidos sobre la ortofoto PNOA.
+- Aspecto del santuario, solo como referencia y sin incluir ninguna imagen: fotografías de Turismo Villena (turismovillena.com) y los planos y fotografías de L. Hernández Alcaraz, «Documentos gráficos inéditos del Santuario de Ntra. Sra. de las Virtudes de Villena», Bilyana 6 (2024-2025), pp. 56-75. Molduras, cotas de forjados y peldaños son aproximados.
+- Las casas, sus fachadas, tapias, aceras y farolas son genéricas: no retratan ninguna vivienda. Sin fotografía de la Fuente del Chopo, su muro y sus caños son supuestos.
 ## Sedes y recintos de las comparsas (La Guarida, La Troya, La Troyica y fachadas)
 - Direcciones de las sedes: Junta Central de Fiestas (juntacentral.com), morosycristianosvillena.com y webs de las comparsas. Portales: CartoCiudad (IGN). Plantas: Catastro (INSPIRE).
 - Contornos de los patios, casco del barco, pistas, escenarios y arbolado: medidos en la ortofoto PNOA (IGN, CC BY 4.0 scne.es).
