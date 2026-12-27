@@ -260,6 +260,7 @@ Bodega Las Virtudes, piscina municipal y resto de `especiales_condomina`: ademá
 ## Avenida de la Constitución norte, rotondas de Celada y Miguel Hernández, gasolinera y templo de Tambor de Granaderos
 - Bordillos, medianas, pintura, plazas, árboles y plantas: trazados sobre la ortofoto PNOA (vuelos de 2017, 2021 y 2024) y el LiDAR de 2023, IGN, CC BY 4.0 scne.es. Carril bici, pasos y paradas: © colaboradores de OpenStreetMap (ODbL). Plantas de edificios: Catastro.
 - Fachadas, arbolado y farolas: fotos de fachada del Catastro (2015), solo como referencia; no se incluyen.
+- Hojas, cortezas, copas y estampas lejanas de los árboles: dibujadas por nuestro propio código (`src/arboles_forma.js`, `scripts/arboles.mjs`), sin fotos ni modelos de otros. El tono de la tierra y el rumbo de los surcos salen de la ortofoto PNOA, IGN, CC BY 4.0 scne.es.
 - Avenida norte y Fuente del Lotero: además, consultas puntuales a la vista de calle, a mano y solo como referencia; no se ha guardado, calcado ni incluido ninguna imagen. El nombre de la fuente lo dio un vecino.
 - La gasolinera va sin marca ni logotipo.
 
