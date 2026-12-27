@@ -353,6 +353,11 @@ Páginas consultadas el 25-12-2026, solo como referencia: ninguna de sus fotos s
 - Aspecto, solo como referencia y sin incluir ninguna imagen: fotos del anuncio de venta de la nave de la esquina (kasa21.es, febrero de 2026); de la gasolinera, dos fotos de prensa de elperiodic.com (19-5-2025); de la avenida, elperiodicodevillena.com (10-12-2019).
 - Escudo del muro: dibujo propio y sencillo hecho en código a partir de su descripción (Wikipedia, «Escudo de Villena»). No se ha encontrado foto del muro: sitio y tamaño del escudo y altura del muro son supuestos, y va sin texto.
 
+## Carretera pueblo-Las Virtudes (`src/lejanas/cv812*.js`, `src/lejanas/ejes.js`, `data/lejanas/cv812_*`)
+- Relieve MDT05, alturas del MDS (edificación y vegetación) y ortofoto PNOA (`data/lejanas/cv812_*.webp` son recortes reducidos): Instituto Geográfico Nacional, CC BY 4.0 scne.es.
+- Plantas y número de pisos: Dirección General del Catastro. Trazado de partida: © colaboradores de OpenStreetMap, ODbL; el eje se ha corregido midiendo sobre la ortofoto.
+- Ventanas, hitos, carteles y detalle del paso del AVE son supuestos.
+
 ## Las Virtudes (`src/lejanas/virtudes.js`, `data/lejanas/virtudes.*`)
 - Relieve MDT05, alturas del MDS (edificación y vegetación) y ortofoto PNOA (`data/lejanas/virtudes.webp` es un recorte reducido): Instituto Geográfico Nacional, CC BY 4.0 scne.es.
 - Plantas y número de pisos: Dirección General del Catastro (INSPIRE). Calles, estanque, fuentes, mesas y Chopo de La Virgen: © colaboradores de OpenStreetMap (ODbL). Anchos del asfalto, pasos de cebra, explanada y arbolado: medidos sobre la ortofoto PNOA.
