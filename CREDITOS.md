@@ -352,3 +352,8 @@ Páginas consultadas el 25-12-2026, solo como referencia: ninguna de sus fotos s
 - Bordillos, isletas, pintura, muro, palmeras, setos y cubiertas: medidos en la ortofoto PNOA 2024 (IGN, CC BY 4.0 scne.es). Alturas: MDS del IGN. Plantas: Catastro (INSPIRE). Situación del semáforo: © colaboradores de OpenStreetMap (ODbL).
 - Aspecto, solo como referencia y sin incluir ninguna imagen: fotos del anuncio de venta de la nave de la esquina (kasa21.es, febrero de 2026); de la gasolinera, dos fotos de prensa de elperiodic.com (19-5-2025); de la avenida, elperiodicodevillena.com (10-12-2019).
 - Escudo del muro: dibujo propio y sencillo hecho en código a partir de su descripción (Wikipedia, «Escudo de Villena»). No se ha encontrado foto del muro: sitio y tamaño del escudo y altura del muro son supuestos, y va sin texto.
+
+## Sedes y recintos de las comparsas (La Guarida, La Troya, La Troyica y fachadas)
+- Direcciones de las sedes: Junta Central de Fiestas (juntacentral.com), morosycristianosvillena.com y webs de las comparsas. Portales: CartoCiudad (IGN). Plantas: Catastro (INSPIRE).
+- Contornos de los patios, casco del barco, pistas, escenarios y arbolado: medidos en la ortofoto PNOA (IGN, CC BY 4.0 scne.es).
+- Aspecto, solo como referencia y sin incluir ninguna imagen: crónicas y serie de sedes de dia4quefuera.es (2018 y 2023) y webs de las comparsas (comparsadeestudiantes.es, morosnuevos.com, bandomarroqui.com, marinoscorsarios.com, andalucesvillena.com, maserosvillena.com). Texturas propias, dibujadas en código; sin escudos, emblemas ni letreros.
