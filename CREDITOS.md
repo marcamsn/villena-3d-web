@@ -359,10 +359,20 @@ Páginas consultadas el 25-12-2026, solo como referencia: ninguna de sus fotos s
 - Plantas y número de pisos: Dirección General del Catastro. Trazado de partida: © colaboradores de OpenStreetMap, ODbL; el eje se ha corregido midiendo sobre la ortofoto.
 - Ventanas, hitos, carteles y detalle del paso del AVE son supuestos.
 
+## La Zafra y la CV-656 (`src/lejanas/{lazafra,zafra_monte,v656_*}.js`, `data/lejanas/{lazafra,zafra_monte,v656_*}.*` y la mitad de levante de `data/lejanas/fondo.*`)
+Relieve (MDT05 y MDT25), MDS de edificación y vegetación y ortofoto PNOA: Instituto Geográfico Nacional, CC BY 4.0 scne.es. Plantas y pisos de las casas: Dirección General del Catastro (INSPIRE). Caminos, trazado del enlace de Fontanares y de la CV-656 (centrado sobre la ortofoto), árboles monumentales y nombre: © OpenStreetMap (ODbL). Hitos y carteles, supuestos. Nombre de la calle: CartoCiudad (IGN). Nombre de la ermita y su espadaña de ladrillo: Wikipedia en español («La Zafra»), solo como dato. Sin fotos de calle: fachadas y portada de la ermita, supuestas.
+
 ## La Encina y la A-31 (`src/lejanas/laencina.js`, `src/lejanas/autovia.js`, `src/lejanas/a31*.js`, `src/lejanas/fondo.js`, `data/lejanas/{laencina,a31_*,fondo}.*`)
 - Relieve MDT05, MDT25 y MDT200, alturas del MDS (edificación y vegetación) y ortofoto PNOA (los `.webp` son recortes reducidos): Instituto Geográfico Nacional, CC BY 4.0 scne.es.
 - Plantas y número de pisos: Dirección General del Catastro (INSPIRE). Calles, vías, estación, iglesia, placa giratoria, pasos superiores y árboles monumentales: © colaboradores de OpenStreetMap, ODbL. El eje de la autovía se ha medido sobre la ortofoto.
 - Sin ninguna fotografía a pie de calle: fachadas, portada y espadaña de la iglesia, andenes, vagones, biondas, pilas de los pasos y carteles son supuestos y genéricos.
+
+## Colonia de Santa Eulalia y la A-31 hacia Alicante (`src/lejanas/{santaeulalia,colonia,eulalia_via,fondosur,a31s*}.js`, `data/lejanas/{santaeulalia,fondosur,a31s_*}.*`)
+- Relieve MDT05, MDT25 y MDT200, alturas del MDS (edificación y vegetación) y ortofoto PNOA (los `.webp` son recortes reducidos): Instituto Geográfico Nacional, CC BY 4.0 scne.es. Las plantas de los edificios de Sax y las tapias se han medido sobre la ortofoto.
+- Plantas del lado de Villena: Dirección General del Catastro (INSPIRE). Calles, vía del tren, enlace y edificios del lado de Sax: © colaboradores de OpenStreetMap, ODbL. Los ejes de las carreteras se han corregido sobre la ortofoto.
+- Descripción de cada edificio y nombres: Decreto 18/2016 del Consell, que declara la colonia Bien de Interés Cultural (BOE-A-2016-2817).
+- Aspecto actual, solo como referencia y sin incluir ninguna imagen: fotografías publicadas por valenciabonita.es (2020), alicanteplaza.es, valenciaplaza.com y elespanol.com (2022). Texturas y relieves propios, dibujados en código; los escudos del palacio van lisos.
+- Sin foto y aproximados: el teatro y la fábrica de harinas por fuera (del decreto), la tienda, la almazara, la casita de la Cadena, los anejos, el color de las casas que no salen en las fotos, los carteles de la carretera y la especie de los árboles.
 
 ## Las Virtudes (`src/lejanas/virtudes.js`, `data/lejanas/virtudes.*`)
 - Relieve MDT05, alturas del MDS (edificación y vegetación) y ortofoto PNOA (`data/lejanas/virtudes.webp` es un recorte reducido): Instituto Geográfico Nacional, CC BY 4.0 scne.es.
