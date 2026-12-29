@@ -390,4 +390,4 @@ Relieve (MDT05 y MDT25), MDS de edificación y vegetación y ortofoto PNOA: Inst
 - Contornos de los patios, casco del barco, pistas, escenarios y arbolado: medidos en la ortofoto PNOA (IGN, CC BY 4.0 scne.es).
 - Aspecto, solo como referencia y sin incluir ninguna imagen: crónicas y serie de sedes de dia4quefuera.es (2018 y 2023) y webs de las comparsas (comparsadeestudiantes.es, morosnuevos.com, bandomarroqui.com, marinoscorsarios.com, andalucesvillena.com, maserosvillena.com). Texturas propias, dibujadas en código; sin escudos, emblemas ni letreros.
 ## Vallas, muros y setos de las casas de las afueras
-- Por dónde van (`data/cierres`): trazados a ojo sobre la Ortofoto 2024, CC BY 4.0 © Institut Cartogràfic Valencià, Generalitat. Alto, material y sitio de casi todos los portones, supuestos.
+- Por dónde van (`data/cierres`): trazados a ojo sobre la Ortofoto 2024, CC BY 4.0 © Institut Cartogràfic Valencià, Generalitat. Alto, material y sitio de casi todos los portones, supuestos. Donde la foto no deja verlo, por los recintos del SIGPAC, © Fondo Español de Garantía Agraria (FEGA), CC BY 4.0, datos transformados, consulta del 29-12-2026.
