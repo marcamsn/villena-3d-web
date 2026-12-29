@@ -228,6 +228,8 @@ Modelo propio. Planta del Catastro, alturas y cubiertas del IGN. Fotos usadas so
 ## Ferrocarril, estación y autovía A-31
 Trazado de OpenStreetMap (ODbL), relieve del IGN (CC BY 4.0) y huellas del Catastro. Aspecto de la estación, andenes, catenaria, tren y bocas del túnel a partir de fotos de Enrique Íñiguez Rodríguez «Qoan» (Wikimedia Commons, 2006-2019, CC BY-SA 3.0 y 4.0), que no se incluyen. Señales, vallas, coches, interior del túnel y fachada de la estación hacia el pueblo son inventados.
 
+Vías de fuera del pueblo y estación Villena AV (`data/tren`, `src/tren_dibujo.js`, `src/tren_estacion.js`): trazado de OpenStreetMap (ODbL) corregido con la ortofoto; rasante, del MDT05; taludes, puentes, planta de la estación y color de la tierra, de la ortofoto PNOA (IGN, CC BY 4.0 scne.es). Alturas y fachadas de la estación, forma de los puentes, catenaria y vallas: supuestas, sin foto a pie de calle.
+
 ## Parques y plazas (`src/singulares/parque_*.js`)
 Medidos sobre la ortofoto PNOA del IGN (junio de 2024, CC BY 4.0) y las alturas de su modelo de superficies. Aspecto del Paseo Chapí, las Malvas, María Auxiliadora, Puerta de Almansa y Comunidad Valenciana a partir de fotos de Wikimedia Commons (2006-2017), que no se incluyen; cada archivo dice cuáles y qué está inventado.
 
