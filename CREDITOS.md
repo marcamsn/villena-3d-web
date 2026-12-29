@@ -2,6 +2,7 @@
 
 - Edificios: Dirección General del Catastro (INSPIRE), datos transformados, consulta del 23-12-2026.
 - Relieve, LiDAR, alturas de edificios y vegetación (MDS) y ortofoto PNOA: CC BY 4.0 scne.es (Instituto Geográfico Nacional).
+- Foto nítida del suelo de todo el término (`data/suelo`, `scripts/suelo.py`): ortofoto de 2024 del Institut Cartogràfic Valencià (© Institut Cartogràfic Valencià, Generalitat; CC BY 4.0), reducida a 1,25 y 2,5 m por punto y con el tono igualado al de la ortofoto PNOA; fuera de la Comunitat Valenciana, PNOA (IGN, CC BY 4.0 scne.es). Límite del término: IGN, CC BY 4.0 scne.es.
 - Aparcamientos y pasos de cebra (`data/marcas.json`): leídos en las ortofotos PNOA de 2024 (IGN, CC BY 4.0 scne.es) y de 2023 del Institut Cartogràfic Valencià (© Institut Cartogràfic Valencià, Generalitat; CC BY 4.0), y completados mirando a mano Google Street View (junio de 2025), del que no se incluye nada.
 - Campos cultivados (`data/campos`): parcelas y uso, SIGPAC, © Fondo Español de Garantía Agraria (FEGA), CC BY 4.0, datos transformados, consulta del 28-12-2026; sitio de cada planta, hileras y surcos, leídos en la ortofoto PNOA (IGN, CC BY 4.0 scne.es).
 - Calles y lugares: © colaboradores de OpenStreetMap (ODbL).
