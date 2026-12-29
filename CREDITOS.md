@@ -3,7 +3,9 @@
 - Edificios: Dirección General del Catastro (INSPIRE), datos transformados, consulta del 23-12-2026.
 - Relieve, LiDAR, alturas de edificios y vegetación (MDS) y ortofoto PNOA: CC BY 4.0 scne.es (Instituto Geográfico Nacional).
 - Aparcamientos y pasos de cebra (`data/marcas.json`): leídos en las ortofotos PNOA de 2024 (IGN, CC BY 4.0 scne.es) y de 2023 del Institut Cartogràfic Valencià (© Institut Cartogràfic Valencià, Generalitat; CC BY 4.0), y completados mirando a mano Google Street View (junio de 2025), del que no se incluye nada.
+- Campos cultivados (`data/campos`): parcelas y uso, SIGPAC, © Fondo Español de Garantía Agraria (FEGA), CC BY 4.0, datos transformados, consulta del 28-12-2026; sitio de cada planta, hileras y surcos, leídos en la ortofoto PNOA (IGN, CC BY 4.0 scne.es).
 - Calles y lugares: © colaboradores de OpenStreetMap (ODbL).
+- Carreteras, caminos y sendas de fuera del pueblo (`data/vias`): trazado de OpenStreetMap (ODbL) y de la red de transporte del IGN (CC BY 4.0 scne.es), con el eje, el ancho y el firme medidos en la ortofoto PNOA (IGN, CC BY 4.0 scne.es). `data/vias` es una base derivada de OpenStreetMap y se ofrece con su misma licencia, ODbL.
 - Portada (data/maqueta.json): versión reducida de esos mismos datos del Catastro, del IGN (relieve y PNOA) y de OpenStreetMap. Código propio.
 - Texturas: ambientCG, https://ambientcg.com (CC0 1.0): Bricks059, Bricks075A, PaintedPlaster017, Plaster001, Asphalt031, Concrete034, PavingStones136, Tiles038 y Wood066. Cielo: Poly Haven (CC0).
 
