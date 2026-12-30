@@ -369,10 +369,13 @@ Páginas consultadas el 25-12-2026, solo como referencia: ninguna de sus fotos s
 ## La Zafra y la CV-656 (`src/lejanas/{lazafra,zafra_monte,v656_*}.js`, `data/lejanas/{lazafra,zafra_monte,v656_*}.*` y la mitad de levante de `data/lejanas/fondo.*`)
 Relieve (MDT05 y MDT25), MDS de edificación y vegetación y ortofoto PNOA: Instituto Geográfico Nacional, CC BY 4.0 scne.es. Plantas y pisos de las casas: Dirección General del Catastro (INSPIRE). Caminos, trazado del enlace de Fontanares y de la CV-656 (centrado sobre la ortofoto), árboles monumentales y nombre: © OpenStreetMap (ODbL). Hitos y carteles, supuestos. Nombre de la calle: CartoCiudad (IGN). Nombre de la ermita y su espadaña de ladrillo: Wikipedia en español («La Zafra»), solo como dato. Sin fotos de calle: fachadas y portada de la ermita, supuestas.
 
+Repaso de 2026 (firmes, tapias, árboles y cuerpos que faltaban en el valle: `scripts/lazafra_repaso.py`, `scripts/termino_faltan.json`): ortofoto de 2024 del Institut Cartogràfic Valencià, CC BY 4.0 Generalitat, y MDS normalizado del IGN, CC BY 4.0 scne.es. Datos transformados.
+
 ## La Encina y la A-31 (`src/lejanas/laencina.js`, `src/lejanas/autovia.js`, `src/lejanas/a31*.js`, `src/lejanas/fondo.js`, `data/lejanas/{laencina,a31_*,fondo}.*`)
 - Relieve MDT05, MDT25 y MDT200, alturas del MDS (edificación y vegetación) y ortofoto PNOA (los `.webp` son recortes reducidos): Instituto Geográfico Nacional, CC BY 4.0 scne.es.
 - Plantas y número de pisos: Dirección General del Catastro (INSPIRE). Calles, vías, estación, iglesia, placa giratoria, pasos superiores y árboles monumentales: © colaboradores de OpenStreetMap, ODbL. El eje de la autovía se ha medido sobre la ortofoto.
-- Sin ninguna fotografía a pie de calle: fachadas, portada y espadaña de la iglesia, andenes, vagones, biondas, pilas de los pasos y carteles son supuestos y genéricos.
+- Aspecto actual, solo como referencia y sin incluir ninguna imagen: Vanesa García López de Andújar, «El poblado ferroviario de La Encina» (X Congreso Internacional de Historia Ferroviaria, 2026, CC BY 4.0) y, con Á. López Sabater y X. Laumain, «El histórico poblado ferroviario de La Encina» (ICOMOS, 2022, CC BY-NC-SA); ficha de La Encina en ERIH; ortofoto de 2024 del Institut Cartogràfic Valencià, CC BY 4.0 Generalitat.
+- Vagones, biondas, pilas de los pasos, carteles y el sitio exacto del mobiliario del paseo son supuestos y genéricos.
 
 ## Colonia de Santa Eulalia y la A-31 hacia Alicante (`src/lejanas/{santaeulalia,colonia,eulalia_via,fondosur,a31s*}.js`, `data/lejanas/{santaeulalia,fondosur,a31s_*}.*`)
 - Relieve MDT05, MDT25 y MDT200, alturas del MDS (edificación y vegetación) y ortofoto PNOA (los `.webp` son recortes reducidos): Instituto Geográfico Nacional, CC BY 4.0 scne.es. Las plantas de los edificios de Sax y las tapias se han medido sobre la ortofoto.
