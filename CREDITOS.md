@@ -9,6 +9,7 @@
 - Calles y lugares: © colaboradores de OpenStreetMap (ODbL).
 - Carreteras, caminos y sendas de fuera del pueblo (`data/vias`): trazado de OpenStreetMap (ODbL) y de la red de transporte del IGN (CC BY 4.0 scne.es), con el eje, el ancho y el firme medidos en la ortofoto PNOA (IGN, CC BY 4.0 scne.es). `data/vias` es una base derivada de OpenStreetMap y se ofrece con su misma licencia, ODbL.
 - Sitios de las afueras (`data/lejanas/sitio_*`, `src/lejanas/sitio_*.js`): suelo y trazado, sobre la ortofoto de 2024 del Institut Cartogràfic Valencià (© Institut Cartogràfic Valencià, Generalitat; CC BY 4.0), retocada; relieve MDT05 y topónimos (IGN, CC BY 4.0 scne.es); posiciones y nombres de cerros, © OpenStreetMap (ODbL). Los informes consultados van en cada módulo y en `notas/a-sitios.md`.
+- Equelite (`src/lejanas/sitio_equelite.js`): pistas, vallas, piscinas y senderos trazados sobre esa misma ortofoto de 2024 (CC BY 4.0 © Institut Cartogràfic Valencià, Generalitat); relieve, MDT05 del IGN (CC BY 4.0 scne.es); la cuenta de pistas, contrastada con el folleto de 2026 de la academia (ferreroacademy.com). Aspecto, visto en fotos de su web y de comunitatvalenciana.com, solo para mirar: ninguna está en el repositorio.
 - Portada (data/maqueta.json): versión reducida de esos mismos datos del Catastro, del IGN (relieve y PNOA) y de OpenStreetMap. Código propio.
 - Texturas: ambientCG, https://ambientcg.com (CC0 1.0): Bricks059, Bricks075A, PaintedPlaster017, Plaster001, Asphalt031, Concrete034, PavingStones136, Tiles038 y Wood066. Cielo: Poly Haven (CC0).
 
